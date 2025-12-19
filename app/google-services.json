@@ -1,0 +1,49 @@
+{
+  "project_info": {
+    "project_number": "774367935390",
+    "firebase_url": "https://controliluminacioniot-default-rtdb.firebaseio.com",
+    "project_id": "controliluminacioniot",
+    "storage_bucket": "controliluminacioniot.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:774367935390:android:646972245e82b2ab0df48f",
+        "android_client_info": {
+          "package_name": "com.example.controliluminacion"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAAEOfV5d_vpk3g_MyXtv5MErkX1qRTc2Y"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:774367935390:android:afc3a69d09d269cb0df48f",
+        "android_client_info": {
+          "package_name": "com.example.iluminacion"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAAEOfV5d_vpk3g_MyXtv5MErkX1qRTc2Y"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
